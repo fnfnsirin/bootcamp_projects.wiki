@@ -1,3 +1,3 @@
 Welcome to the bootcamp_projects wiki!
-![Super Sales on Locker Studio](https://datastudio.google.com/reporting/af9245e2-4e48-4a04-bdad-6a627089b71d)
-![Super Sales on Tableau Public](https://public.tableau.com/shared/Z8FYKB5Z7?:display_count=n&:origin=viz_share_link)
+![Super Sales on Locker Studio](![Locker Studio](https://user-images.githubusercontent.com/113036307/204126654-7ae06a8c-c0c4-423f-b2a3-9f6d7b2daf39.png))
+![Super Sales on Tableau Public](![Tableau](https://user-images.githubusercontent.com/113036307/204126664-99ea3e20-62dd-444b-91d3-185bea472c90.png))
